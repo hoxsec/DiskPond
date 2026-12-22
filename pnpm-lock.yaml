@@ -121,8 +121,8 @@ catalogs:
       specifier: ^10.0.3
       version: 10.0.3
     cron-parser:
-      specifier: 5.4.0
-      version: 5.4.0
+      specifier: 5.10.1
+      version: 5.10.1
     dotenv:
       specifier: ^17.4.2
       version: 17.4.2
@@ -331,7 +331,7 @@ importers:
         version: 3.14.4(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       cron-parser:
         specifier: 'catalog:'
-        version: 5.4.0
+        version: 5.10.1
       filesize:
         specifier: 'catalog:'
         version: 11.0.19
@@ -2878,8 +2878,8 @@ packages:
     resolution: {integrity: sha512-9IkYqtX3YHPCzoVg1Py+o9057a3i0fp7S530UWokCSaFVTc7CwXPRiOjRjBQQ18ZCNafx78YfnG+HALxtVmOGA==}
     engines: {node: '>=10.0.0'}
 
-  cron-parser@5.4.0:
-    resolution: {integrity: sha512-HxYB8vTvnQFx4dLsZpGRa0uHp6X3qIzS3ZJgJ9v6l/5TJMgeWQbLkR5yiJ5hOxGbc9+jCADDnydIe15ReLZnJA==}
+  cron-parser@5.10.1:
+    resolution: {integrity: sha512-pKRrRagItwk9rGIStcUyMxFX34x56zoX3KDf9HJ4ttwkXIK1qxK63EvXvEDmlxI9AdPJ+Y7TEKRftRlW5eSS7A==}
     engines: {node: '>=18'}
 
   cross-dirname@0.1.0:
@@ -6612,7 +6612,7 @@ snapshots:
       nan: 2.30.0
     optional: true
 
-  cron-parser@5.4.0:
+  cron-parser@5.10.1:
     dependencies:
       luxon: 3.7.2
 
